@@ -1,5 +1,5 @@
 ** Uploading an image
-*** Characteristic Information
+**** Characteristic Information
 - Goal in context:
   - Student should be able to:
     + Upload image (png, gif),
@@ -13,15 +13,15 @@
 **** Failed End Condition: File, link to repo, student name, image name and github link  are not in gallery
 **** Primary Actor: Student
 **** Trigger: Student uploads image
-*** Main Success Scenario
-**** User uploads image with student name, image name and github link
-**** User gets confirmation of upload
-**** Image, student name, image name and link to code snippet are visible in gallery
-*** Extensions
-**** Wrong image format: error message
-*** Open Issues
-**** Github link or code snippet?
-**** Uploading?
+**** Main Success Scenario
++ User uploads image with student name, image name and github link
++ User gets confirmation of upload
++ Image, student name, image name and link to code snippet are visible in gallery
+**** Extensions
++ Wrong image format: error message
+**** Open Issues
++ Github link or code snippet?
++ Uploading?
 
 
 
