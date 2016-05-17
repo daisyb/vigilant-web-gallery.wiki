@@ -2,10 +2,10 @@
 *** Characteristic Information
 **** Goal in context:
 - Student should be able to:
-++ Upload image (png, gif),
-++ Get confirmation of upload,  
-++ Upload code snippet and give link to github repository
-++ Be able to view it in the gallery
+    + Upload image (png, gif),
+    + Get confirmation of upload,  
+    + Upload code snippet and give link to github repository
+    + Be able to view it in the gallery
 **** Scope: Student
 **** Level: Summary
 **** Preconditions: Student has png or gif file
