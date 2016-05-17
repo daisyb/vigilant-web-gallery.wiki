@@ -1,22 +1,22 @@
 ** Uploading an image
-**** Characteristic Information
-- Goal in context:
-  - Student should be able to:
-    + Upload image (png, gif),
-    + Get confirmation of upload,  
-    + Upload code snippet and give link to github repository
-    + Be able to view it in the gallery
-**** Scope: Student
-**** Level: Summary
-**** Preconditions: Student has png or gif file
-**** Success End Condition: File, link to repo, student name, image name and github link are in gallery
-**** Failed End Condition: File, link to repo, student name, image name and github link  are not in gallery
-**** Primary Actor: Student
-**** Trigger: Student uploads image
-**** Main Success Scenario
-+ User uploads image with student name, image name and github link
-+ User gets confirmation of upload
-+ Image, student name, image name and link to code snippet are visible in gallery
+A. Characteristic Information
+ - Goal in context:
+   - Student should be able to:
+     + Upload image (png, gif),
+     + Get confirmation of upload,  
+     + Upload code snippet and give link to github repository
+     + Be able to view it in the gallery
+ - Scope: Student
+ - Level: Summary
+ - Preconditions: Student has png or gif file
+ - Success End Condition: File, link to repo, student name, image name and github link are in gallery
+ - Failed End Condition: File, link to repo, student name, image name and github link  are not in gallery
+ - Primary Actor: Student
+ - Trigger: Student uploads image
+B. Main Success Scenario
+ 1. User uploads image with student name, image name and github link
+ 2. User gets confirmation of upload
+ 3. Image, student name, image name and link to code snippet are visible in gallery
 **** Extensions
 + Wrong image format: error message
 **** Open Issues
