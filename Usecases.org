@@ -1,7 +1,7 @@
 ** Uploading an image
 *** Characteristic Information
-**** Goal in context:
-- Student should be able to:
+- Goal in context:
+  - Student should be able to:
     + Upload image (png, gif),
     + Get confirmation of upload,  
     + Upload code snippet and give link to github repository
