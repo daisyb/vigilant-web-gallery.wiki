@@ -1,13 +1,13 @@
-* Division of Labor
-*** Front end - Daisy
+
+** Front end - Daisy
 - Slide show
 - Side bar with other galleries
 
-*** Uploading - Krzysztof
+** Uploading - Krzysztof
 - Main goal: Custom uploading software that ties into backend
 - Stretch goal: Drag and drop uploading
 
-*** Database - David
+** Database - David
 - Database is SQLite
 - Each gallery is stored as a table formated as such:
 
@@ -20,13 +20,13 @@
 - Ability to delete row by image name
 - Ability to delete table
 
-*** Documentation/Deployment/Testing - Nicholas
+** Documentation/Deployment/Testing - Nicholas
 - Writing up documentation for future generations
 - Deploying the app on a Digital Ocean box. Deployment should ideally by a simple python script (Fabric)
 - Testing each bit of functionality, maybe basic security testing (SQL injection)
 
 
-*** Middleware - Michael
+** Middleware - Michael
 - Flask application
 - Connects backend with frontend
 
