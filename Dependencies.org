@@ -1,0 +1,6 @@
+* Dependencies
+
+- pip
+-  PythonMagick
+- Imagemagick
+- Sqlite
