@@ -1,6 +1,8 @@
 * Dependencies
 
 - pip
--  PythonMagick
+- PythonMagick
 - Imagemagick
 - Sqlite
+- python-dev 
+- nginx
