@@ -6,3 +6,5 @@
 - Sqlite
 - python-dev 
 - nginx
+- JQuery
+- Flask
