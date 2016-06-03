@@ -1,8 +1,13 @@
 * Dependencies
 
 - pip
-- PythonMagick
+  - virtualenv 		
+  - uwsgi		
+  - flask
+  - json
+- python-pythonmagick
 - Imagemagick
 - Sqlite
 - python-dev 
 - nginx
+
