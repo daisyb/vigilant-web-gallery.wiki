@@ -6,6 +6,10 @@
   - flask
   - json
 - python-pythonmagick
+- python-os
+- python-hashlib
+- python-urllib2
+- python-werkzeug.utils-secure_filename
 - Imagemagick
 - Sqlite
 - python-dev 
