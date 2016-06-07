@@ -1,0 +1,15 @@
+#+TITLE: Notes on Deployment
+I used these two guides for my deployment scripts ([[https://github.com/NicholasLYang/vigilant-installer][Installer]]): 
+    - [[https://www.digitalocean.com/community/tutorials/how-to-deploy-a-flask-application-on-an-ubuntu-vps][Guide 1]]
+    - [[https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps][Guide 2]]
+However, you only really need guide 1. Guide 2 helps with debugging, but it's not really necessary. However, guide 1 is very flawed. Here's few issues I ran into:
+    - Database isn't recognized 
+      - Solution: Use absolute path for database, not relative (i.e. ~/myapp/mydb.db not mydb.db)
+    - Flask isn't installed
+      - Solution: Add the following lines to the wsgi file before the import:
+        ``` activate_this = '/path/to/FlaskApp/venv/bin/activate_this.py'
+execfile(activate_this, dict(__file__=activate_this)) ```
+    - /var/ isn't allowed to be edited
+      - Solution: Either recursively change the group using ``` chgrp -r ``` or just use root
+    
+
