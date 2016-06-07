@@ -7,6 +7,10 @@
   - json
   - sqlite3
 - python-pythonmagick
+- python-os
+- python-hashlib
+- python-urllib2
+- python-werkzeug.utils-secure_filename
 - Imagemagick
 - Sqlite
 - python-dev 
