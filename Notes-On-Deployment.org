@@ -10,8 +10,6 @@ However, you only really need guide 1. Guide 2 helps with debugging, but it's no
         : activate_this = '/path/to/FlaskApp/venv/bin/activate_this.py'
         : execfile(activate_this, dict(__file__=activate_this)) ```
     - /var/ isn't allowed to be edited
-      - Solution: Either recursively change the group using 
-        : chgrp -r 
-    or just use root
+      - Solution: Either recursively change the group of /var/ or just use root
     
 
