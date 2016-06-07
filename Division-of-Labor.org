@@ -1,6 +1,6 @@
 
 ** Front end - Daisy
-- Slide show
+- Images are displayed with 
 - Side bar with other galleries
 
 ** Uploading - Krzysztof
@@ -11,24 +11,26 @@
 - Database is SQLite
 - Each gallery is stored as a table formated as such:
 
-| User name    | Image name   | Image filepath      | Github link                  |
-|--------------+--------------+---------------------+------------------------------|
-| Sally Shears | Razor Blades | ../images/razor.png | github.com/mollymillions/mdl |
-|              |              |                     |                              | 
+| User name    | Image name   | Image filepath      | 
+|--------------+--------------+---------------------+
+| Sally Shears | Razor Blades | ../image_name/      | 
+|              |              |                     | 
 
 - Should be get/set methods for each column
-- Ability to delete row by image name
-- Ability to delete table
+- Images are stored in a file along with a thumbnail
+
+
 
 ** Documentation/Deployment/Testing - Nicholas
 - Writing up documentation for future generations
 - Deploying the app on a Digital Ocean box. Deployment should ideally by a simple python script (Fabric)
 - Testing each bit of functionality, maybe basic security testing (SQL injection)
-
+- Python script for deleting images and galleries
 
 ** Middleware - Michael
 - Flask application
 - Connects backend with frontend
+- API that allows python deletion script to get list of galleries 
 
 
   
