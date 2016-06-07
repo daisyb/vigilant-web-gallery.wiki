@@ -1,5 +1,0 @@
-- change vigilant-web-gallery to vigilantwebgallery
-- Add activate venv lines to wsgi script
-- rename app.py to __init__.py
-- change permissions for a bunch of stuff to rwx 
-- change group of code to www-data
