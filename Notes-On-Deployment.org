@@ -7,9 +7,11 @@ However, you only really need guide 1. Guide 2 helps with debugging, but it's no
       - Solution: Use absolute path for database, not relative (i.e. ~/myapp/mydb.db not mydb.db)
     - Flask isn't installed
       - Solution: Add the following lines to the wsgi file before the import:
-        ``` activate_this = '/path/to/FlaskApp/venv/bin/activate_this.py'
-execfile(activate_this, dict(__file__=activate_this)) ```
+        : activate_this = '/path/to/FlaskApp/venv/bin/activate_this.py'
+        : execfile(activate_this, dict(__file__=activate_this)) ```
     - /var/ isn't allowed to be edited
-      - Solution: Either recursively change the group using ``` chgrp -r ``` or just use root
+      - Solution: Either recursively change the group using 
+        : chgrp -r 
+    or just use root
     
 
