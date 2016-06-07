@@ -5,8 +5,11 @@
   - uwsgi		
   - flask
   - json
+  - sqlite3
 - python-pythonmagick
 - Imagemagick
 - Sqlite
 - python-dev 
 - nginx
+- git
+- mod-wsgi
